@@ -1,0 +1,69 @@
+#MainWidget {
+    background-color: aliceblue;
+}
+
+#title {
+    font-size: 60px;
+    font-weight: bolder;
+    color: black;
+}
+
+#subtitle {
+    font-size: 30px;
+}
+
+#scope_title {
+    font-size: 20px;
+}
+
+#edit_title {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+#input {
+    padding: 10px 8px;
+    border: 1px solid gray;
+    border-radius: 6px;
+}
+
+#input_btn {
+    color: white;
+    border-radius: 10px;
+    background-color: rgb(24, 119, 191);
+}
+
+#card {
+    min-width: 500px;
+    min-height: 200px;
+    background-color: rgb(197, 231, 252);
+    border-radius: 10px;
+}
+#input_readonly {
+    font-size: 18px;
+    background-color: goldenrod;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    min-width: 480px;
+}
+#new_btn {
+    font-size: 15px;
+    /* margin-left: 410px; */
+    padding: 10px 30px;
+    background-color: aliceblue;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+#new_btn:hover{
+    background-color: rgb(197, 231, 252);
+}
+#attempts {
+    font-size: 15px;
+    color: black;
+    /* margin-right: 420px; */
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: none;
+}
